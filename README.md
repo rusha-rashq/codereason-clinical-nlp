@@ -6,30 +6,30 @@ CodeReason demonstrates how Large Language Models (LLMs) can assist clinical cod
 
 ## Features
 
-- AI-assisted ICD-10 code recommendation
-- Evidence-backed coding rationale
-- Human review confidence indicators
-- Synthetic clinical document detection
+* AI-assisted ICD-10 code recommendation
+* Evidence-backed coding rationale
+* Human review confidence indicators
+* Synthetic clinical document detection
 
 ## Tech Stack
 
-- Python
-- Streamlit
-- Claude Sonnet 4.6 via Anthropic Claude API
-- MTSamples Clinical Note
+* Python
+* Streamlit
+* Anthropic Claude API (Claude Sonnet 4.6)
+* MTSamples Clinical Notes
 
 ## Project Structure
 
-```
+```text
 .
-├── app.py                  # Main Streamlit application
-├── requirements.txt        # Python dependencies
+├── app.py
+├── requirements.txt
 ├── .streamlit/
-│   └── secrets.toml        # API configuration (not included in repository)
+│   └── secrets.toml        # API configuration (not included in the repository)
 ├── README.md
-├── Cotiviti_Intern_Assessment_Report.docx
-├── Cotiviti_Presentation_Final_CodeReason.pptx
-├── Cotiviti_Video_Presentation.mp4
+├── Cotiviti Intern Assessment Report - Rushali Dhar - Purdue University.docx
+├── Cotiviti_Presentation_Final - CodeReason.pptx
+├── Cotiviti Video Presentation.mp4
 └── .gitignore
 ```
 
@@ -38,11 +38,11 @@ CodeReason demonstrates how Large Language Models (LLMs) can assist clinical cod
 1. Clone the repository.
 
 ```bash
-git clone <repository-url>
-cd <repository-name>
+git clone <codereason-clinical-nlp>
+cd <codereason-clinical-nlp>
 ```
 
-2. Install dependencies.
+2. Install the required dependencies.
 
 ```bash
 pip install -r requirements.txt
@@ -54,7 +54,7 @@ pip install -r requirements.txt
 ANTHROPIC_API_KEY = "your_api_key_here"
 ```
 
-4. Start the application.
+4. Launch the application.
 
 ```bash
 streamlit run app.py
@@ -62,12 +62,12 @@ streamlit run app.py
 
 ## Repository Contents
 
-This repository includes:
+This repository contains all deliverables for the Cotiviti Intern Assessment:
 
-- **Clinical NLP Proof of Concept** (Streamlit application)
-- **Assessment Report** (`.docx`)
-- **Presentation Slides** (`.pptx`)
-- **Presentation Video** (`.mp4`)
+* **Clinical NLP Proof of Concept** (`app.py`)
+* **Assessment Report** (`Cotiviti Intern Assessment Report - Rushali Dhar - Purdue University.docx`)
+* **Presentation Slides** (`Cotiviti_Presentation_Final - CodeReason.pptx`)
+* **Presentation Video** (`Cotiviti Video Presentation.mp4`)
 
 ## Disclaimer
 
